@@ -8,7 +8,7 @@
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-ff718d.svg)](LICENSE)
 [![Node.js 20+](https://img.shields.io/badge/node.js-20%2B-4ed3a5.svg)](package.json)
 [![Hermes skill](https://img.shields.io/badge/Hermes-skill-57d5e8.svg)](SKILL.md)
-[![Writes: guarded](https://img.shields.io/badge/check--in_writes-guarded-ffbe55.svg)](#safety-model)
+[![Writes: guarded](https://img.shields.io/badge/check--in_writes-guarded-ffbe55.svg)](#safety-model) [![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
 
 [Install](#install-as-a-hermes-skill) · [Workflow](#what-it-does) · [Support](#support-model) · [ANA adapter](#ana-verified-adapter) · [Source audit](references/source-audit.md)
 </div>
